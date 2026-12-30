@@ -44,7 +44,9 @@ Also merged: [OWASP FIASSE](https://github.com/OWASP/FIASSE/pull/30) · [OWASP A
 
 ### Papers and writing
 
-[SemGuard, IEEE AEECT 2026](https://doi.org/10.1109/AEECT69724.2026.11657880) · [Traceable Autonomy, preprint](https://doi.org/10.5281/zenodo.22847266) · [Impersonation Ambiguity, preprint](https://doi.org/10.5281/zenodo.22302105)
+[No Findings ≠ No Coverage](https://doi.org/10.5281/zenodo.25526987): 16 of the 18 open-source AI security scanners I tested said “clean” at least once when part of the scan had failed
+
+[SemGuard, IEEE AEECT 2026](https://doi.org/10.1109/AEECT69724.2026.11657880) · [Traceable Autonomy, preprint](https://doi.org/10.5281/zenodo.22847266) · [Silent Functional Regression, report](https://doi.org/10.5281/zenodo.24563602) · [Impersonation Ambiguity, preprint](https://doi.org/10.5281/zenodo.22302105)
 
 [When SAFE Means Never Ran](https://abdaullahag.github.io/blog/mcp-scanner-fail-open.html): a fail-open bug in Cisco's MCP scanner
 
