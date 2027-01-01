@@ -19,7 +19,7 @@
 
 <a href="https://github.com/AbdaullahAG/SemGuard"><img src="assets/semguard.svg" width="400" alt="SemGuard: catches prompt attacks in Arabic, Arabizi and English. 0.989 mean F1."></a>
 <a href="https://github.com/AbdaullahAG/autonomous-ai-red-blue-lab"><img src="assets/redblue.svg" width="400" alt="AI Red/Blue Lab: agents attack, patch and re-attack a live app. 7 of 10 patches passed."></a>
-<a href="https://github.com/AbdaullahAG/ThreatLens"><img src="assets/threatlens.svg" width="400" alt="ThreatLens: checks IPs, domains, hashes and CVEs across 6 APIs. Listed in Awesome OSINT."></a>
+<a href="https://github.com/AbdaullahAG/ThreatLens"><img src="assets/threatlens.svg" width="400" alt="ThreatLens: checks IPs, domains, hashes and CVEs across 8 sources. Listed in Awesome OSINT."></a>
 <a href="https://github.com/ahmadali9250/Rased"><img src="assets/rased.svg" width="400" alt="Rased: a dashcam app that spots potholes on the phone. 6th of 350 teams."></a>
 
 More: [tawfeer-llm](https://github.com/AbdaullahAG/tawfeer-llm) cuts Arabic token costs · [TrustGuard AI](https://github.com/AbdaullahAG/Trustguard_AI) reviews privacy policies · [OpenTrace](https://github.com/AbdaullahAG/OpenTrace) explains your feed
